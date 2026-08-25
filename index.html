@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Motivační dopis - Martin Pilo</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #525659;
+            color: #222222;
+            line-height: 1.6;
+            font-size: 13px;
+            display: flex;
+            justify-content: center;
+            padding: 20px 0;
+        }
+
+        .letter-container {
+            width: 210mm;
+            min-height: 297mm;
+            background: #ffffff;
+            padding: 40px 45px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.4);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        /* Hlavička s kontakty */
+        .header {
+            display: flex;
+            justify-content: space-between;
+            border-bottom: 2px solid #a00000;
+            padding-bottom: 15px;
+            margin-bottom: 30px;
+        }
+
+        .header .sender h1 {
+            font-size: 22px;
+            color: #a00000;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 4px;
+        }
+
+        .header .sender p {
+            font-size: 12px;
+            color: #555555;
+        }
+
+        .header .recipient {
+            text-align: right;
+            font-size: 12px;
+            color: #333333;
+        }
+
+        .header .recipient strong {
+            color: #a00000;
+            font-size: 13px;
+        }
+
+        /* Předmět */
+        .subject {
+            font-size: 15px;
+            font-weight: bold;
+            color: #111111;
+            margin-bottom: 20px;
+        }
+
+        /* Hlavní text */
+        .content p {
+            margin-bottom: 14px;
+            text-align: justify;
+        }
+
+        .content ul {
+            margin: 10px 0 18px 20px;
+        }
+
+        .content li {
+            margin-bottom: 6px;
+        }
+
+        .content strong {
+            color: #111111;
+        }
+
+        /* Podpis */
+        .signature {
+            margin-top: 30px;
+        }
+
+        .signature p {
+            margin-bottom: 4px;
+        }
+
+        /* Tiskové nastavení (A4) */
+        @page {
+            size: A4 portrait;
+            margin: 0;
+        }
+
+        @media print {
+            body {
+                background-color: #ffffff;
+                padding: 0;
+            }
+
+            .letter-container {
+                box-shadow: none;
+                width: 210mm;
+                height: 297mm;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="letter-container">
+        <div>
+            <!-- Hlavička -->
+            <header class="header">
+                <div class="sender">
+                    <h1>Martin Pilo</h1>
+                    <p>Brno</p>
+                    <p>Tel:+420 705 956 708</p>
+                    <p>E-mail: martinpiloprace@gmail.com</p>
+                </div>
+                <div class="recipient">
+                    <p><strong>Teplárny Brno, a.s.</strong></p>
+                    <p>Provoz Maloměřice</p>
+                    <p>Obřanská 940/60</p>
+                    <p>614 00 Brno - Maloměřice</p>
+                </div>
+            </header>
+
+            <!-- Předmět -->
+            <div class="subject">
+                Věc: Reakce na pracovní pozici Vzorkař – Provoz Maloměřice
+            </div>
+
+            <!-- Obsah dopisu -->
+            <main class="content">
+                <p>Vážení představitelé Tepláren Brno,</p>
+
+                <p>reaguji na pracovní pozici <strong>Vzorkař</strong> v provozu Maloměřice. Hledáte spolehlivého pracovníka se zodpovědným přístupem k práci a dobrou znalostí PC – přesně takovou kombinaci vám mohu ihned nabídnout.</p>
+
+                <p>Dlouhodobě pracuji v manuálních a logistických provozech v Brně. V SAKO Brno jsem získal praxi s manipulací a tříděním materiálu, ve skladech jsem odpovídal za kontrolu kvality i expedici. Pracovní i bezpečnostní postupy plním vždy přesně. Samotný postup odběru vzorků se rád a rychle naučím.</p>
+
+                <p>Velkou výhodou pro tuto pozici je má <strong>pokročilá znalost práce s počítačem</strong>. Ve svém volném čase se věnuji vývoji webových aplikací v programu Visual Studio Code, takže práce s PC, zadávání dat, zápis protokolů ani obsluha jakéhokoli firemního softwaru pro mě nepředstavuje žádný problém.</p>
+
+                <p><strong>Co vám dále mohu nabídnout:</strong></p>
+                <ul>
+                    <li><strong>Spolehlivost a dochvilnost:</strong> Dvousměnný provoz (ranní/odpolední) mi plně vyhovuje a na směny chodím vždy včas.</li>
+                    <li><strong>Fyzickou zdatnost a flexibilitu:</strong> Nemám problém s údržbou zařízení, úklidem pracoviště ani manuální manipulací s palivem a popílkem podle pokynů.</li>
+                </ul>
+
+                <p>Hledám stabilní zaměstnání u silné brněnské společnosti a jsem připraven ihned nastoupit. Rád vám své zkušenosti a zájem o pozici představím na osobním pohovoru.</p>
+            </main>
+        </div>
+
+        <!-- Podpis -->
+        <footer class="signature">
+            <p>S pozdravem,</p>
+            <br>
+            <p><strong>Martin Pilo</strong></p>
+        </footer>
+    </div>
+</body>
+</html>
